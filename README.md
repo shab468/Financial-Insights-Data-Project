@@ -1,6 +1,6 @@
 # JPMorgan vs. Peers: Bank Stock Performance Dashboard
 
-An automated Python pipeline and Tableau dashboard comparing JPMorgan's return and risk against Bank of America, Wells Fargo, Citigroup and the S&P 500.
+An automated Python pipeline and analysis comparing JPMorgan's return and risk against Bank of America, Wells Fargo, Citigroup and the S&P 500.
 
 ## Results at a Glance
 
